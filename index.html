@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Bullet Improver</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="app-header">
+      <p class="eyebrow">Resume Builder</p>
+      <h1>Resume Bullet Improver</h1>
+      <p class="lede">Paste one bullet. Get a stronger, impact-focused version.</p>
+    </header>
+
+    <section class="tool" aria-labelledby="tool-title">
+      <div class="panel input-panel">
+        <label id="tool-title" for="bullet-input">Your resume bullet</label>
+        <textarea
+          id="bullet-input"
+          placeholder="Example: Helped team make reports faster"
+        ></textarea>
+
+        <div class="example-bullets" aria-label="Example resume bullets">
+          <p>Try an example</p>
+          <button type="button" class="example-button">Helped team make weekly reports faster</button>
+          <button type="button" class="example-button">Worked on a dashboard for sales data</button>
+          <button type="button" class="example-button">Made onboarding checklist for new interns</button>
+        </div>
+
+        <fieldset class="tone-options">
+          <legend>Choose a tone</legend>
+
+          <label class="tone-choice">
+            <input type="radio" name="tone" value="formal" checked>
+            Formal
+          </label>
+
+          <label class="tone-choice">
+            <input type="radio" name="tone" value="strong">
+            Strong
+          </label>
+
+          <label class="tone-choice">
+            <input type="radio" name="tone" value="concise">
+            Concise
+          </label>
+        </fieldset>
+
+        <button id="improve-button" type="button">Improve Bullet</button>
+      </div>
+
+      <div class="panel output-panel">
+        <h2>Improved versions</h2>
+        <div id="output-box" class="output-box output-list" aria-live="polite">
+          Your improved bullets will appear here.
+        </div>
+      </div>
+    </section>
+
+    <section class="example-strip" aria-label="Writing inspiration">
+      <img
+        class="example-image"
+        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+        alt="Laptop on a desk with planning notes"
+      >
+      <p>Start with the work you did, then add the result it created.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1b1f24;
+  background: #f4f7f3;
+}
+
+.page {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.app-header {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #23615f;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 720px;
+  margin-bottom: 16px;
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+.lede {
+  max-width: 620px;
+  margin-bottom: 0;
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+.tool {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.panel {
+  min-height: 360px;
+  padding: 24px;
+  border: 1px solid #dde5db;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 14px 34px rgba(27, 31, 36, 0.08);
+}
+
+label,
+h2 {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+textarea {
+  width: 100%;
+  min-height: 210px;
+  resize: vertical;
+  padding: 16px;
+  border: 1px solid #c8d2c7;
+  border-radius: 8px;
+  font: inherit;
+  line-height: 1.5;
+  color: #1b1f24;
+}
+
+textarea:focus {
+  outline: 3px solid rgba(35, 97, 95, 0.22);
+  border-color: #23615f;
+}
+
+.example-bullets {
+  margin-top: 14px;
+}
+
+.example-bullets p {
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #33413f;
+}
+
+.example-button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid #c8d2c7;
+  color: #23615f;
+  background: #f8faf7;
+  text-align: left;
+}
+
+.example-button:hover {
+  background: #e7f3ef;
+}
+
+.tone-options {
+  margin: 16px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.tone-options legend {
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.tone-choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 10px 8px 0;
+  padding: 10px 12px;
+  border: 1px solid #c8d2c7;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #33413f;
+  background: #f8faf7;
+  cursor: pointer;
+}
+
+.tone-choice input {
+  accent-color: #23615f;
+}
+
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+  color: #ffffff;
+  background: #23615f;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b4f4d;
+}
+
+button:disabled {
+  background: #78908d;
+  cursor: wait;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.output-box {
+  min-height: 246px;
+  padding: 16px;
+  border: 1px solid #c8d2c7;
+  border-radius: 8px;
+  line-height: 1.6;
+  color: #1f2937;
+  background: #f8faf7;
+}
+
+.output-list {
+  display: grid;
+  gap: 12px;
+}
+
+.output-box.ready {
+  border-color: #23615f;
+  background: #eef8f3;
+}
+
+.output-box.error {
+  border-color: #b42318;
+  color: #7a271a;
+  background: #fff4f2;
+}
+
+.output-box.notice {
+  border-color: #c69214;
+  color: #533f04;
+  background: #fff8df;
+}
+
+.result-item {
+  padding: 14px;
+  border: 1px solid #d7e0d6;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.result-text {
+  margin: 0;
+}
+
+.copy-button {
+  width: auto;
+  margin-top: 12px;
+  padding: 9px 12px;
+  color: #23615f;
+  background: #e7f3ef;
+}
+
+.copy-button:hover {
+  background: #d7e9e4;
+}
+
+.loading-state {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #40514f;
+}
+
+.loader {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #c8d2c7;
+  border-top-color: #23615f;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.example-strip {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 18px;
+  align-items: center;
+  margin-top: 20px;
+  padding: 14px;
+  border: 1px solid #dde5db;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.example-strip p {
+  margin: 0;
+  color: #40514f;
+  line-height: 1.5;
+}
+
+.example-image {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+@media (max-width: 780px) {
+  .page {
+    width: min(100% - 24px, 640px);
+    padding: 24px 0;
+  }
+
+  .tool {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+  }
+
+  .example-strip {
+    grid-template-columns: 1fr;
+  }
+}
